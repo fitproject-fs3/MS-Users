@@ -1,0 +1,15 @@
+C:\Users\maldo\FitProject\Producto\Backend\MS-Users\src\main\java\com\fitproject\users\repository\UserRepository.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Users\src\main\java\com\fitproject\users\dto\AuthRequest.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Users\src\main\java\com\fitproject\users\service\UserService.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Users\src\main\java\com\fitproject\users\config\DataSeeder.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Users\src\main\java\com\fitproject\users\config\SecurityConfig.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Users\src\main\java\com\fitproject\users\dto\CreateUserRequest.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Users\src\main\java\com\fitproject\users\controller\UserController.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Users\src\main\java\com\fitproject\users\config\PasswordConfig.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Users\src\main\java\com\fitproject\users\model\UserRole.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Users\src\main\java\com\fitproject\users\config\DatabaseMigration.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Users\src\main\java\com\fitproject\users\dto\UserDTO.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Users\src\main\java\com\fitproject\users\dto\AuthResponse.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Users\src\main\java\com\fitproject\users\model\User.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Users\src\main\java\com\fitproject\users\controller\GlobalExceptionHandler.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Users\src\main\java\com\fitproject\users\UsersApplication.java
